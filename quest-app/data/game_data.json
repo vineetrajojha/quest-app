@@ -1,0 +1,46 @@
+{
+	"game_title": "Quest of Wonders",
+	"version": "1.0.0",
+	"player": {
+		"starting_health": 100,
+		"starting_gold": 50,
+		"inventory": ["torch", "rope"]
+	},
+	"world": {
+		"regions": [
+			{
+				"name": "Whispering Forest",
+				"description": "A dense forest filled with ancient trees and hidden paths.",
+				"enemies": ["wolf", "treant"],
+				"loot_table": ["herb", "wooden_shield"]
+			},
+			{
+				"name": "Sandy Dunes",
+				"description": "Endless dunes with the ruins of an old kingdom.",
+				"enemies": ["sand_worm", "bandit"],
+				"loot_table": ["ancient_coin", "brass_amulet"]
+			}
+		]
+	},
+	"quests": [
+		{
+			"id": 1,
+			"name": "Find the Lost Map",
+			"summary": "Locate the missing map piece in the Whispering Forest.",
+			"reward_gold": 25,
+			"reward_items": ["compass"]
+		},
+		{
+			"id": 2,
+			"name": "Clear the Dunes",
+			"summary": "Drive off bandits terrorizing desert caravans.",
+			"reward_gold": 50,
+			"reward_items": ["sand_boots"]
+		}
+	],
+	"settings": {
+		"difficulty": "normal",
+		"audio": true,
+		"graphics_quality": "high"
+	}
+}

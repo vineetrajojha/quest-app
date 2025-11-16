@@ -6,7 +6,7 @@ import type { GameData } from '@/app/types'; // Import our new type
 export async function GET() {
   try {
     const dataDirectory = path.join(process.cwd(), 'data');
-    const filePath = path.join(dataDirectory, 'game_data.json');
+    const filePath = path.join(dataDirectory, './game_data.json');
     
     const fileContents = await fs.readFile(filePath, 'utf8');
     

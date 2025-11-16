@@ -1,11 +1,14 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import MainMenu from '../components/MainMenu';
-import ViewRegions from '../components/ViewRegions';
-import ViewQuests from '../components/ViewQuests';
-import StartDemo from '../components/StartDemo';
-import type { GameData } from './types'; // Import the main type
+
+// NEW, correct imports (using path aliases):
+import MainMenu from '@/components/MainMenu';
+import ViewRegions from '@/components/ViewRegions';
+import ViewQuests from '@/components/ViewQuests';
+import StartDemo from '@/components/StartDemo';
+
+import type { GameData } from './types'; // This import is still correct
 
 // Define a type for our possible views
 type ViewState = 'menu' | 'start' | 'regions' | 'quests';
